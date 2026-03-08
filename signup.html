@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign Up - Kotoka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="auth-body">
+    <main class="auth-wrap">
+      <section class="auth-card">
+        <a class="auth-logo" href="index.html" rel="home">Kotoka.</a>
+        <h1 class="auth-title">Sign Up</h1>
+        <p class="auth-sub">Create your account and start applying today.</p>
+        <p id="signup-feedback" class="auth-msg" aria-live="polite"></p>
+
+        <form class="auth-form" action="#" method="post">
+          <label for="signup-name">Full Name</label>
+          <input
+            id="signup-name"
+            name="name"
+            type="text"
+            placeholder="John Cliverton"
+            required
+          />
+          <label for="signup-email">Email Address</label>
+          <input
+            id="signup-email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          />
+          <label for="signup-password">Password</label>
+          <input
+            id="signup-password"
+            name="password"
+            type="password"
+            minlength="6"
+            placeholder="Create a password"
+            required
+          />
+          <button type="submit" class="auth-btn">Create Account</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a href="login.html">Sign In</a></p>
+      </section>
+    </main>
+    <script src="js/users.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
+

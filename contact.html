@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Kotoka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-body">
+    <div class="page-wrap">
+      <header class="top-bar">
+        <a href="index.html" class="logo">Kotoka.</a>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="contact.html" class="active">Contact</a>
+          <a href="about.html">About us</a>
+        </nav>
+        <div class="nav-actions">
+          <a class="btn btn-light" href="login.html">Sign In</a>
+          <a class="btn btn-primary" href="signup.html">Sign Up</a>
+        </div>
+      </header>
+
+      <main class="about-main">
+        <section class="about-top">
+          <h1>Contact Us</h1>
+          <p>Reach out to our team for support, partnerships, or hiring-related questions.</p>
+        </section>
+
+        <section class="about-box">
+          <h2>Contact Details</h2>
+          <table class="about-table">
+            <tr>
+              <th>Support Email</th>
+              <td>support@kotoka.com</td>
+            </tr>
+            <tr>
+              <th>Phone</th>
+              <td>+1 202 555 0188</td>
+            </tr>
+            <tr>
+              <th>Working Hours</th>
+              <td>Monday - Friday, 9:00 AM - 6:00 PM</td>
+            </tr>
+          </table>
+        </section>
+
+        <section class="card contact-card">
+          <h2>Quick Message</h2>
+          <p id="contact-feedback" class="form-msg" aria-live="polite"></p>
+          <form id="contact-form" class="main-form" action="#" method="post">
+            <div class="form-grid">
+              <div class="field-group">
+                <label for="contact-name">Full Name</label>
+                <input id="contact-name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="field-group">
+                <label for="contact-email">Email</label>
+                <input
+                  id="contact-email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="contact-message">Message</label>
+              <textarea
+                id="contact-message"
+                rows="4"
+                placeholder="Write your message"
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary send-btn">Send Message</button>
+          </form>
+        </section>
+      </main>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
+

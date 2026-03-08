@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Kotoka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-body">
+    <div class="page-wrap">
+      <header class="top-bar">
+        <a href="index.html" class="logo">Kotoka.</a>
+        <nav class="nav-links">
+          <a href="dashboard.html" class="active">Profile</a>
+          <a href="jobs.html">Jobs</a>
+          <a href="postJob.html">Post jobs</a>
+          
+        </nav>
+        <div class="nav-actions">
+          <button class="btn btn-light" id="logout-btn" type="button">Log Out</button>
+        </div>
+      </header>
+
+      <main class="page">
+        <section class="card">
+          <h1>Dashboard</h1>
+          <p>Welcome back, <strong id="current-user-name">User</strong>.</p>
+          <table class="about-table">
+            <tr>
+              <th>Full Name</th>
+              <td id="dashboard-name">-</td>
+            </tr>
+            <tr>
+              <th>Email</th>
+              <td id="dashboard-email">-</td>
+            </tr>
+            <tr>
+              <th>Role</th>
+              <td id="dashboard-role">-</td>
+            </tr>
+          </table>
+        </section>
+      </main>
+    </div>
+    <script src="js/main.js"></script>
+  </body>
+</html>
+

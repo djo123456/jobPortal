@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In - Kotoka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="auth-body">
+    <main class="auth-wrap">
+      <section class="auth-card">
+        <a class="auth-logo" href="index.html">Kotoka.</a>
+        <h1 class="auth-title">Sign In</h1>
+        <p class="auth-sub">Welcome back. Enter your details to continue.</p>
+        <p id="login-feedback" class="auth-msg" aria-live="polite"></p>
+
+        <form class="auth-form" action="#" method="post">
+          <label for="login-email">Email Address</label>
+          <input
+            id="login-email"
+            name="email"
+            type="email"
+            placeholder="you@example.com"
+            required
+          />
+          <label for="login-password">Password</label>
+          <input
+            id="login-password"
+            name="password"
+            type="password"
+            placeholder="Enter your password"
+            required
+          />
+          <button type="submit" class="auth-btn">Sign In</button>
+        </form>
+
+        <p class="auth-switch">Don’t have an account? <a href="signup.html">Sign Up</a></p>
+      </section>
+    </main>
+    <script src="js/users.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
+

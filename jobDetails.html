@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Details - Kotoka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-body" data-job-title="">
+    <div class="page-wrap">
+      <header class="top-bar">
+        <a href="index.html" class="logo">Kotoka.</a>
+        <nav class="nav-links">
+          <a href="jobs.html" class="active">Jobs</a>
+          <a href="postJob.html">Post jobs</a>
+          <a href="dashboard.html">Profile</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="btn btn-light" id="logout-btn" type="button">Log Out</button>
+        </div>
+      </header>
+
+      <main class="detail-page">
+        <section class="detail-hero">
+          <div class="hero-top">
+            <span class="detail-tag">Opportunity</span>
+            <a href="jobs.html" class="btn btn-light back-link">Back to Jobs</a>
+          </div>
+          <h1 id="job-details-title" class="hero-title">Job Details</h1>
+          <p id="job-details-summary" class="hero-sub">Loading selected job details...</p>
+          <p id="job-details-error" class="form-msg error" style="display: none"></p>
+
+          <div class="info-grid" aria-label="Job quick facts">
+            <article class="info-card">
+              <p class="info-label">Position</p>
+              <p class="info-value" id="job-position">-</p>
+            </article>
+            <article class="info-card">
+              <p class="info-label">Company</p>
+              <p class="info-value" id="job-company">-</p>
+            </article>
+            <article class="info-card">
+              <p class="info-label">Location</p>
+              <p class="info-value" id="job-location">-</p>
+            </article>
+            <article class="info-card">
+              <p class="info-label">Type</p>
+              <p class="info-value" id="job-type">-</p>
+            </article>
+            <article class="info-card">
+              <p class="info-label">Salary</p>
+              <p class="info-value" id="job-salary">-</p>
+            </article>
+          </div>
+
+          <article class="text-card">
+            <h2>Role Overview</h2>
+            <p id="job-description" class="text-body">-</p>
+          </article>
+        </section>
+
+        <section class="card apply-card apply-box" id="apply-section">
+          <h2>Apply for This Role</h2>
+          <p id="application-feedback" class="form-msg" aria-live="polite"></p>
+          <form id="application-form" class="main-form" action="#" method="post">
+            <input id="application-job-title" name="jobTitle" type="hidden" value="" />
+            <div class="detail-grid">
+              <div class="field-group">
+                <label for="application-name">Full Name</label>
+                <input
+                  id="application-name"
+                  name="fullName"
+                  type="text"
+                  placeholder="Your full name"
+                  required
+                />
+              </div>
+              <div class="field-group">
+                <label for="application-email">Email</label>
+                <input
+                  id="application-email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </div>
+              <div class="field-group">
+                <label for="application-phone">Phone Number</label>
+                <input
+                  id="application-phone"
+                  name="phone"
+                  type="text"
+                  placeholder="+1 202 555 0100"
+                  required
+                />
+              </div>
+              <div class="field-group">
+                <label for="application-resume">Resume Link</label>
+                <input
+                  id="application-resume"
+                  name="resume"
+                  type="url"
+                  placeholder="https://your-resume-link.com"
+                  required
+                />
+              </div>
+            </div>
+            <div class="field-group">
+              <label for="application-message">Cover Letter</label>
+              <textarea
+                id="application-message"
+                name="message"
+                rows="5"
+                placeholder="Write a short introduction"
+                required
+              ></textarea>
+            </div>
+            <div class="detail-actions">
+              <button type="submit" class="btn btn-primary">Submit Application</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/jobDetails.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
+

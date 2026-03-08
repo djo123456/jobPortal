@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jobs - Kotoka</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page-body">
+    <div class="page-wrap">
+      <header class="top-bar">
+        <a href="index.html" class="logo">Kotoka.</a>
+        <nav class="nav-links">
+          <a href="dashboard.html">Profile</a>
+          <a href="jobs.html" class="active">Jobs</a>
+          <a href="postJob.html">Post jobs</a>
+          
+        </nav>
+        <div class="nav-actions">
+          <button class="btn btn-light" id="logout-btn" type="button">
+            Log Out
+          </button>
+        </div>
+      </header>
+      <main class="jobs-page">
+        <section class="jobs-hero">
+          <div>
+            <h1>Remote Jobs</h1>
+            <p>
+              Discover curated opportunities and freshly posted roles from your
+              dashboard.
+            </p>
+          </div>
+          <span class="jobs-tag">Live Listings</span>
+        </section>
+        <section
+          id="jobs-container"
+          class="jobs-grid"
+          aria-live="polite"
+        ></section>
+      </main>
+    </div>
+    <script src="js/data.js"></script>
+    <script src="js/jobs.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
